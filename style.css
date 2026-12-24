@@ -123,3 +123,13 @@ footer a { color: var(--peche); }
 footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+
+/* Politique de confidentialité d'un jeu */
+.langues { display: flex; gap: 8px; margin-bottom: 8px; }
+.langues a { font-weight: 800; text-decoration: none; padding: 10px 16px; border-radius: 999px; background: var(--peche); color: var(--prune); }
+.texte .meta { color: var(--prune-doux); margin-top: 0; }
+.tableau { overflow-x: auto; margin: 16px 0; }
+.tableau table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 15px; }
+.tableau th, .tableau td { border: 1px solid var(--peche-fonce); padding: 8px 10px; text-align: left; vertical-align: top; }
+.tableau th { background: var(--peche); }
+.texte hr { margin: 56px 0; border: none; border-top: 3px dashed var(--peche-fonce); }

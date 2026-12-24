@@ -8,7 +8,8 @@ Site vitrine statique (HTML + CSS, aucun outil à installer) hébergé sur GitHu
 |---|---|
 | `index.html` | Accueil : présentation du studio, liste des jeux, contact |
 | `motmagik.html` | Page de MotMagik avec lien Google Play |
-| `confidentialite.html` | Politique de confidentialité (obligatoire pour le Play Store et AdMob) |
+| `confidentialite.html` | Confidentialité du site + liens vers la politique de chaque jeu |
+| `motmagik-confidentialite.html` | Politique de confidentialité de MotMagik (FR/EN), reprise du dépôt motmagik-privacy |
 | `mentions-legales.html` | Mentions légales (obligatoire en France) |
 | `app-ads.txt` | Autorise AdMob à vendre la pub de vos applis (doit être à la racine du domaine) |
 | `404.html` | Page d'erreur |
@@ -41,7 +42,7 @@ Tout est rempli (AdMob `pub-2367508982670315`, package `fr.ponponinc.motmagik`, 
 ## Côté Play Console et AdMob
 
 - Play Console › MotMagik › **Présence sur le Play Store › Fiche principale** : site web = `https://ponpongames.fr`
-- Play Console › **Contenu de l'appli › Règles de confidentialité** : `https://ponpongames.fr/confidentialite.html`
+- Play Console › **Contenu de l'appli › Règles de confidentialité** : `https://ponpongames.fr/motmagik-confidentialite.html`
 - AdMob › Applis › MotMagik › **app-ads.txt** : lancer la vérification (peut prendre jusqu'à 24 h).
 
 ## Ajouter un jeu
