@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ponpon Games – Jeux mobiles de lettres et de réflexion</title>
+  <meta name="description" content="Ponpon Games crée des petits jeux mobiles pour Android. Découvrez MotMagik, le jeu de lettres où l'on trouve des mots en faisant glisser son doigt sur une roue.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="favicon.svg" alt="">Ponpon Games</a>
+    <nav aria-label="Navigation principale">
+      <a href="#jeux">Nos jeux</a>
+      <a href="#studio">Le studio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Des petits jeux malins pour votre téléphone</h1>
+        <p>Ponpon Games crée des jeux mobiles simples, joyeux et qui font travailler la tête. Notre premier jeu, MotMagik, vous fait trouver des mots en faisant glisser votre doigt sur une roue de lettres.</p>
+        <a class="btn" href="motmagik.html">Découvrir MotMagik</a>
+      </div>
+      <div class="roue">
+        <svg viewBox="0 0 300 310" role="img" aria-label="Roue de lettres de MotMagik : les lettres M, O et T sont reliées pour former le mot MOT">
+          <g font-family="Fredoka, Nunito, sans-serif" font-weight="700" text-anchor="middle">
+            <g fill="#ffd23f"><rect x="83" y="6" width="42" height="42" rx="13"/><rect x="129" y="6" width="42" height="42" rx="13"/><rect x="175" y="6" width="42" height="42" rx="13"/></g>
+            <g fill="#2b1b3d" font-size="24"><text x="104" y="35">M</text><text x="150" y="35">O</text><text x="196" y="35">T</text></g>
+            <circle cx="150" cy="205" r="108" fill="#2b1b3d" opacity=".12"/>
+            <circle cx="150" cy="200" r="108" fill="#fff"/>
+            <polyline points="150,128 79.8,216 93.7,155.1" fill="none" stroke="#ff5a5f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <g fill="#ffd23f"><circle cx="206.3" cy="155.1" r="21"/><circle cx="220.2" cy="216" r="21"/><circle cx="181.2" cy="264.9" r="21"/><circle cx="118.8" cy="264.9" r="21"/></g>
+            <g fill="#ff5a5f"><circle cx="150" cy="128" r="21"/><circle cx="79.8" cy="216" r="21"/><circle cx="93.7" cy="155.1" r="21"/></g>
+            <g fill="#2b1b3d" font-size="23"><text x="206.3" y="163">A</text><text x="220.2" y="224">G</text><text x="181.2" y="273">I</text><text x="118.8" y="273">K</text></g>
+            <g fill="#fff" font-size="23"><text x="150" y="136">M</text><text x="79.8" y="224">O</text><text x="93.7" y="163">T</text></g>
+            <circle cx="150" cy="200" r="14" fill="#2ec4b6"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="bande blanche" id="jeux">
+    <div class="wrap">
+      <h2>Nos jeux</h2>
+      <div class="jeux">
+        <article class="jeu">
+          <img class="icone" src="images/motmagik-icone.png" alt="Icône de MotMagik" width="84" height="84">
+          <div>
+            <h3>MotMagik</h3>
+            <p>Reliez les lettres de la roue pour former des mots et remplir la grille. 500 niveaux, du plus simple au plus corsé.</p>
+            <a href="motmagik.html">En savoir plus</a>
+          </div>
+        </article>
+        <article class="jeu bientot">
+          <div class="icone" aria-hidden="true">?</div>
+          <div>
+            <h3>Prochain jeu</h3>
+            <p>Un nouveau jeu est en préparation. Revenez bientôt !</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bande" id="studio">
+    <div class="wrap">
+      <h2>Le studio</h2>
+      <p class="texte">Ponpon Games est un studio indépendant qui conçoit et développe des jeux pour Android. L'idée : des jeux qu'on lance pour cinq minutes dans les transports ou le soir sur le canapé, faciles à prendre en main et agréables à regarder.</p>
+      <div class="atouts">
+        <div class="atout"><div class="pastille" style="background:#ff5a5f">1</div><h3>Gratuits</h3><p>Nos jeux sont gratuits, financés par de la publicité discrète.</p></div>
+        <div class="atout"><div class="pastille" style="background:#2ec4b6">2</div><h3>En français</h3><p>Des dictionnaires et des niveaux pensés pour les francophones.</p></div>
+        <div class="atout"><div class="pastille" style="background:#ffd23f;color:#2b1b3d">3</div><h3>Sans inscription</h3><p>Aucun compte à créer : on installe et on joue.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bande prune" id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Une question, un bug, une idée de niveau ? Écrivez-nous :<br>
+        <a href="mailto:ponponfun@proton.me"><strong>ponponfun@proton.me</strong></a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Ponpon Games</span>
+    <nav aria-label="Liens légaux">
+      <a href="confidentialite.html">Politique de confidentialité</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
