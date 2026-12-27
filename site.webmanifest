@@ -1,0 +1,10 @@
+{
+  "name": "Ponpon Games",
+  "short_name": "Ponpon Games",
+  "icons": [
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#ffe9d6",
+  "background_color": "#ffe9d6",
+  "display": "browser"
+}
