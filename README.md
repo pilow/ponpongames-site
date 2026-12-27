@@ -13,7 +13,7 @@ Site vitrine statique (HTML + CSS, aucun outil à installer) hébergé sur GitHu
 | `mentions-legales.html` | Mentions légales (obligatoire en France) |
 | `app-ads.txt` | Autorise AdMob à vendre la pub de vos applis (doit être à la racine du domaine) |
 | `404.html` | Page d'erreur |
-| `style.css` | Toutes les couleurs et la mise en forme (identité « Bonbon ») |
+| `style.css` | Toutes les couleurs et la mise en forme (identité « Nuit douce », couleurs du logo mascotte) |
 | `favicon.svg` | Logo / icône de l'onglet |
 
 ## À compléter avant la mise en ligne
