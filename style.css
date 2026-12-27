@@ -43,7 +43,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--turquoise); outli
 .top { padding-block: 18px; }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .logo { display: flex; align-items: center; text-decoration: none; }
-.logo img { display: block; height: clamp(44px, 7vw, 60px); width: auto; image-rendering: pixelated; }
+.logo img { display: block; height: clamp(60px, 10vw, 92px); width: auto; image-rendering: pixelated; }
 .pied-marque { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 .pied-marque img { display: block; height: 40px; width: auto; image-rendering: pixelated; }
 .top nav { display: flex; gap: 6px; flex-wrap: wrap; }
@@ -135,3 +135,10 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 .tableau th, .tableau td { border: 1px solid var(--peche-fonce); padding: 8px 10px; text-align: left; vertical-align: top; }
 .tableau th { background: var(--peche); }
 .texte hr { margin: 56px 0; border: none; border-top: 3px dashed var(--peche-fonce); }
+
+/* Section studio avec la mascotte */
+.studio { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(20px, 5vw, 64px); align-items: center; }
+.mascotte { display: block; width: clamp(120px, 18vw, 200px); height: auto; image-rendering: pixelated; animation: rebond 2.4s ease-in-out infinite; }
+@keyframes rebond { 50% { transform: translateY(-10px); } }
+@media (max-width: 600px) { .studio { grid-template-columns: minmax(0, 1fr); } .mascotte { margin: 0 auto; } }
+@media (prefers-reduced-motion: reduce) { .mascotte { animation: none; } }
