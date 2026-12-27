@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3b2a55">
   <title>Ponpon Games – Jeux mobiles de lettres et de réflexion</title>
   <meta name="description" content="Ponpon Games crée des petits jeux mobiles pour Android. Découvrez MotMagik, le jeu de lettres où l'on trouve des mots en faisant glisser son doigt sur une roue.">
   <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -11,14 +12,14 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="./"><img src="images/logo.svg" alt="Ponpon Games" width="174" height="60"></a>
+    <a class="logo" href="./"><img src="images/logo-sombre.svg" alt="Ponpon Games" width="174" height="60"></a>
     <nav aria-label="Navigation principale">
       <a href="#jeux">Nos jeux</a>
       <a href="#studio">Le studio</a>
@@ -31,23 +32,23 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <h1>Des petits jeux malins pour votre téléphone</h1>
+        <h1>Des petits jeux <em>malins</em> pour votre téléphone</h1>
         <p>Ponpon Games crée des jeux mobiles simples, joyeux et qui font travailler la tête. Notre premier jeu, MotMagik, vous fait trouver des mots en faisant glisser votre doigt sur une roue de lettres.</p>
         <a class="btn" href="motmagik.html">Découvrir MotMagik</a>
       </div>
       <div class="roue">
         <svg viewBox="0 0 300 310" role="img" aria-label="Roue de lettres de MotMagik : les lettres M, O et T sont reliées pour former le mot MOT">
-          <g font-family="Fredoka, Nunito, sans-serif" font-weight="700" text-anchor="middle">
-            <g fill="#ffd23f"><rect x="83" y="6" width="42" height="42" rx="13"/><rect x="129" y="6" width="42" height="42" rx="13"/><rect x="175" y="6" width="42" height="42" rx="13"/></g>
-            <g fill="#2b1b3d" font-size="24"><text x="104" y="35">M</text><text x="150" y="35">O</text><text x="196" y="35">T</text></g>
-            <circle cx="150" cy="205" r="108" fill="#2b1b3d" opacity=".12"/>
-            <circle cx="150" cy="200" r="108" fill="#fff"/>
-            <polyline points="150,128 79.8,216 93.7,155.1" fill="none" stroke="#ff5a5f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-            <g fill="#ffd23f"><circle cx="206.3" cy="155.1" r="21"/><circle cx="220.2" cy="216" r="21"/><circle cx="181.2" cy="264.9" r="21"/><circle cx="118.8" cy="264.9" r="21"/></g>
-            <g fill="#ff5a5f"><circle cx="150" cy="128" r="21"/><circle cx="79.8" cy="216" r="21"/><circle cx="93.7" cy="155.1" r="21"/></g>
-            <g fill="#2b1b3d" font-size="23"><text x="206.3" y="163">A</text><text x="220.2" y="224">G</text><text x="181.2" y="273">I</text><text x="118.8" y="273">K</text></g>
-            <g fill="#fff" font-size="23"><text x="150" y="136">M</text><text x="79.8" y="224">O</text><text x="93.7" y="163">T</text></g>
-            <circle cx="150" cy="200" r="14" fill="#2ec4b6"/>
+          <g font-family="Pixelify Sans, Nunito, sans-serif" font-weight="400" text-anchor="middle">
+            <g fill="#fff0a8"><rect x="83" y="6" width="42" height="42" rx="0"/><rect x="129" y="6" width="42" height="42" rx="0"/><rect x="175" y="6" width="42" height="42" rx="0"/></g>
+            <g fill="#3b2a55" font-size="26"><text x="104" y="35">M</text><text x="150" y="35">O</text><text x="196" y="35">T</text></g>
+            <circle cx="150" cy="208" r="108" fill="#241835"/>
+            <circle cx="150" cy="200" r="108" fill="#4a3670" stroke="#a68fe8" stroke-width="4"/>
+            <polyline points="150,128 79.8,216 93.7,155.1" fill="none" stroke="#ffb3c7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <g fill="#fff0a8"><circle cx="206.3" cy="155.1" r="21"/><circle cx="220.2" cy="216" r="21"/><circle cx="181.2" cy="264.9" r="21"/><circle cx="118.8" cy="264.9" r="21"/></g>
+            <g fill="#ffb3c7"><circle cx="150" cy="128" r="21"/><circle cx="79.8" cy="216" r="21"/><circle cx="93.7" cy="155.1" r="21"/></g>
+            <g fill="#3b2a55" font-size="25"><text x="206.3" y="163">A</text><text x="220.2" y="224">G</text><text x="181.2" y="273">I</text><text x="118.8" y="273">K</text></g>
+            <g fill="#3b2a55" font-size="25"><text x="150" y="136">M</text><text x="79.8" y="224">O</text><text x="93.7" y="163">T</text></g>
+            <circle cx="150" cy="200" r="14" fill="#a68fe8"/>
           </g>
         </svg>
       </div>
@@ -87,9 +88,9 @@
         <img class="mascotte" src="images/mascotte.svg" alt="La mascotte de Ponpon Games, un petit personnage violet coiffé d'un bonnet à pompon" width="192" height="240">
       </div>
       <div class="atouts">
-        <div class="atout"><div class="pastille" style="background:#ff5a5f">1</div><h3>Gratuits</h3><p>Nos jeux sont gratuits, financés par de la publicité discrète.</p></div>
-        <div class="atout"><div class="pastille" style="background:#2ec4b6">2</div><h3>En français</h3><p>Des dictionnaires et des niveaux pensés pour les francophones.</p></div>
-        <div class="atout"><div class="pastille" style="background:#ffd23f;color:#2b1b3d">3</div><h3>Sans inscription</h3><p>Aucun compte à créer : on installe et on joue.</p></div>
+        <div class="atout"><div class="pastille">1</div><h3>Gratuits</h3><p>Nos jeux sont gratuits, financés par de la publicité discrète.</p></div>
+        <div class="atout"><div class="pastille">2</div><h3>En français</h3><p>Des dictionnaires et des niveaux pensés pour les francophones.</p></div>
+        <div class="atout"><div class="pastille">3</div><h3>Sans inscription</h3><p>Aucun compte à créer : on installe et on joue.</p></div>
       </div>
     </div>
   </section>
